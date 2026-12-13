@@ -4,7 +4,7 @@ external help file: Celerium.Nova-Help.xml
 HelpUri: https://celerium.github.io/Celerium.Nova/site/Internal/Get-clNovaCardLayout.html
 Locale: en-US
 Module Name: Celerium.Nova
-ms.date: 12/03/2026
+ms.date: 12/13/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Get-clNovaCardLayout
@@ -22,6 +22,7 @@ Calculates how many summary cards are placed in each row
 
 ```
 Get-clNovaCardLayout [-Count] <int> [[-MaxPerRow] <int>] [[-MaxPerRowTablet] <int>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION

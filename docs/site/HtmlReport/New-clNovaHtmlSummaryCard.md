@@ -4,7 +4,7 @@ external help file: Celerium.Nova-Help.xml
 HelpUri: https://celerium.github.io/Celerium.Nova/site/HtmlReport/New-clNovaHtmlSummaryCard.html
 Locale: en-US
 Module Name: Celerium.Nova
-ms.date: 12/03/2026
+ms.date: 12/13/2026
 parent: HtmlReport
 PlatyPS schema version: 2024-05-01
 title: New-clNovaHtmlSummaryCard
@@ -23,7 +23,7 @@ Creates the HTML of one summary card
 ```
 New-clNovaHtmlSummaryCard [-Title] <string> [-Value] <Object> [[-Note] <string>]
  [[-Percent] <double>] [[-Color] <string>] [[-Icon] <string>] [[-Tooltip] <string>]
- [[-Url] <string>] [[-ResourcePath] <string>]
+ [[-Url] <string>] [[-ResourcePath] <string>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION

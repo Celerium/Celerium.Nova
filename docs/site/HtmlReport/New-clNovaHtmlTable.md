@@ -4,7 +4,7 @@ external help file: Celerium.Nova-Help.xml
 HelpUri: https://celerium.github.io/Celerium.Nova/site/HtmlReport/New-clNovaHtmlTable.html
 Locale: en-US
 Module Name: Celerium.Nova
-ms.date: 12/03/2026
+ms.date: 12/13/2026
 parent: HtmlReport
 PlatyPS schema version: 2024-05-01
 title: New-clNovaHtmlTable
@@ -24,6 +24,7 @@ Creates the HTML of a sortable, searchable table card from PowerShell objects
 New-clNovaHtmlTable [[-InputObject] <Object[]>] [[-Property] <string[]>]
  [[-ColumnName] <IDictionary>] [[-StatusMap] <IDictionary>] [[-Title] <string>] [[-Id] <string>]
  [[-PageSize] <int>] [[-Note] <string[]>] [[-DateFormat] <string>] [[-ResourcePath] <string>]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION

@@ -4,7 +4,7 @@ external help file: Celerium.Nova-Help.xml
 HelpUri: https://celerium.github.io/Celerium.Nova/site/Internal/ConvertTo-clNovaHtmlEncoded.html
 Locale: en-US
 Module Name: Celerium.Nova
-ms.date: 12/03/2026
+ms.date: 12/13/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: ConvertTo-clNovaHtmlEncoded
@@ -21,7 +21,7 @@ Encodes text so that it can safely be placed in HTML
 ### __AllParameterSets
 
 ```
-ConvertTo-clNovaHtmlEncoded [[-InputObject] <Object>]
+ConvertTo-clNovaHtmlEncoded [[-InputObject] <Object>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION

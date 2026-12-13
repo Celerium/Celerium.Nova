@@ -4,7 +4,7 @@ external help file: Celerium.Nova-Help.xml
 HelpUri: https://celerium.github.io/Celerium.Nova/site/Internal/Get-clNovaHtmlIcon.html
 Locale: en-US
 Module Name: Celerium.Nova
-ms.date: 12/03/2026
+ms.date: 12/13/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Get-clNovaHtmlIcon
@@ -21,7 +21,7 @@ Gets an inline SVG icon for an HTML report
 ### __AllParameterSets
 
 ```
-Get-clNovaHtmlIcon [-Name] <string> [[-ResourcePath] <string>]
+Get-clNovaHtmlIcon [-Name] <string> [[-ResourcePath] <string>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION

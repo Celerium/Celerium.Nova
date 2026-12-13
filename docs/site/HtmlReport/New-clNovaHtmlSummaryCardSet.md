@@ -4,7 +4,7 @@ external help file: Celerium.Nova-Help.xml
 HelpUri: https://celerium.github.io/Celerium.Nova/site/HtmlReport/New-clNovaHtmlSummaryCardSet.html
 Locale: en-US
 Module Name: Celerium.Nova
-ms.date: 12/03/2026
+ms.date: 12/13/2026
 parent: HtmlReport
 PlatyPS schema version: 2024-05-01
 title: New-clNovaHtmlSummaryCardSet
@@ -22,7 +22,7 @@ Creates the HTML of a group of summary cards that are laid out in evenly filled 
 
 ```
 New-clNovaHtmlSummaryCardSet [-Card] <Object[]> [[-MaxPerRow] <int>] [[-Id] <string>]
- [[-ResourcePath] <string>]
+ [[-ResourcePath] <string>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION

@@ -4,7 +4,7 @@ external help file: Celerium.Nova-Help.xml
 HelpUri: https://celerium.github.io/Celerium.Nova/site/Internal/Expand-clNovaHtmlTemplate.html
 Locale: en-US
 Module Name: Celerium.Nova
-ms.date: 12/03/2026
+ms.date: 12/13/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Expand-clNovaHtmlTemplate
@@ -21,7 +21,7 @@ Replaces the {{Name}} tokens of an HTML template with values
 ### __AllParameterSets
 
 ```
-Expand-clNovaHtmlTemplate [-Template] <string> [-Token] <IDictionary>
+Expand-clNovaHtmlTemplate [-Template] <string> [-Token] <IDictionary> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
