@@ -21,7 +21,7 @@ Gets the content of a file used to build an HTML report
 ### __AllParameterSets
 
 ```
-Get-clNovaHtmlResource [-Name] <string> [[-ResourcePath] <string>] [<CommonParameters>]
+Get-clNovaHtmlResource [-Name] <string> [[-ResourcePath] <string>]
 ```
 
 ## DESCRIPTION

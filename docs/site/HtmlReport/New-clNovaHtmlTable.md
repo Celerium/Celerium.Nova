@@ -24,7 +24,6 @@ Creates the HTML of a sortable, searchable table card from PowerShell objects
 New-clNovaHtmlTable [[-InputObject] <Object[]>] [[-Property] <string[]>]
  [[-ColumnName] <IDictionary>] [[-StatusMap] <IDictionary>] [[-Title] <string>] [[-Id] <string>]
  [[-PageSize] <int>] [[-Note] <string[]>] [[-DateFormat] <string>] [[-ResourcePath] <string>]
- [<CommonParameters>]
 ```
 
 ## DESCRIPTION
