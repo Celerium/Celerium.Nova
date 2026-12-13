@@ -4,7 +4,7 @@ external help file: Celerium.Nova-Help.xml
 HelpUri: https://celerium.github.io/Celerium.Nova/site/Internal/Get-clNovaHtmlResource.html
 Locale: en-US
 Module Name: Celerium.Nova
-ms.date: 12/03/2026
+ms.date: 12/13/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Get-clNovaHtmlResource
@@ -21,7 +21,7 @@ Gets the content of a file used to build an HTML report
 ### __AllParameterSets
 
 ```
-Get-clNovaHtmlResource [-Name] <string> [[-ResourcePath] <string>]
+Get-clNovaHtmlResource [-Name] <string> [[-ResourcePath] <string>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION

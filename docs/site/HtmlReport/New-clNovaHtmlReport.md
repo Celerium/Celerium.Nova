@@ -4,7 +4,7 @@ external help file: Celerium.Nova-Help.xml
 HelpUri: https://celerium.github.io/Celerium.Nova/site/HtmlReport/New-clNovaHtmlReport.html
 Locale: en-US
 Module Name: Celerium.Nova
-ms.date: 12/03/2026
+ms.date: 12/13/2026
 parent: HtmlReport
 PlatyPS schema version: 2024-05-01
 title: New-clNovaHtmlReport
@@ -28,7 +28,7 @@ New-clNovaHtmlReport [[-InputObject] <Object[]>] [[-Path] <string>] [[-Title] <s
  [[-NavigationItem] <Object[]>] [[-BrandText] <string>] [[-BrandIcon] <string>]
  [[-BrandLogoPath] <string>] [[-BrandLogoCollapsedPath] <string>] [[-FaviconPath] <string>]
  [[-BrandUrl] <string>] [[-Description] <string>] [[-Author] <string>] [[-Footer] <string>]
- [[-ResourceMode] <string>] [[-ResourcePath] <string>] [-WhatIf] [-Confirm]
+ [[-ResourceMode] <string>] [[-ResourcePath] <string>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION

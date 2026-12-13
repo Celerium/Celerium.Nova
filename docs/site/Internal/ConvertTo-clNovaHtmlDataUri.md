@@ -4,7 +4,7 @@ external help file: Celerium.Nova-Help.xml
 HelpUri: https://celerium.github.io/Celerium.Nova/site/Internal/ConvertTo-clNovaHtmlDataUri.html
 Locale: en-US
 Module Name: Celerium.Nova
-ms.date: 12/03/2026
+ms.date: 12/13/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: ConvertTo-clNovaHtmlDataUri
@@ -21,7 +21,7 @@ Converts an image file to a data uri that can be embedded in an HTML page
 ### __AllParameterSets
 
 ```
-ConvertTo-clNovaHtmlDataUri [-Path] <string>
+ConvertTo-clNovaHtmlDataUri [-Path] <string> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
