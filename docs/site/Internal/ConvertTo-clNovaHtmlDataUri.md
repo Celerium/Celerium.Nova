@@ -21,7 +21,7 @@ Converts an image file to a data uri that can be embedded in an HTML page
 ### __AllParameterSets
 
 ```
-ConvertTo-clNovaHtmlDataUri [-Path] <string>
+ConvertTo-clNovaHtmlDataUri [-Path] <string> [<CommonParameters>]
 ```
 
 ## DESCRIPTION
