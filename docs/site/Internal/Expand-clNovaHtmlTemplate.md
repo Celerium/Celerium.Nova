@@ -21,7 +21,7 @@ Replaces the {{Name}} tokens of an HTML template with values
 ### __AllParameterSets
 
 ```
-Expand-clNovaHtmlTemplate [-Template] <string> [-Token] <IDictionary> [<CommonParameters>]
+Expand-clNovaHtmlTemplate [-Template] <string> [-Token] <IDictionary>
 ```
 
 ## DESCRIPTION

@@ -21,7 +21,7 @@ Encodes text so that it can safely be placed in HTML
 ### __AllParameterSets
 
 ```
-ConvertTo-clNovaHtmlEncoded [[-InputObject] <Object>] [<CommonParameters>]
+ConvertTo-clNovaHtmlEncoded [[-InputObject] <Object>]
 ```
 
 ## DESCRIPTION

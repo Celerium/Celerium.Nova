@@ -1,7 +1,7 @@
 ---
 document type: module
 parent: Home
-Help Version: 1.0.0.0
+Help Version: 1.0.1.0
 HelpInfoUri: https://celerium.github.io/Celerium.Nova/docs/cab/
 Locale: en-US
 Module Guid: c1224352-27dd-401d-aad5-cdd171b98fe5

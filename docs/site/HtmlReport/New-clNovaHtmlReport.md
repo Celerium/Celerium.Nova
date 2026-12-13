@@ -28,7 +28,7 @@ New-clNovaHtmlReport [[-InputObject] <Object[]>] [[-Path] <string>] [[-Title] <s
  [[-NavigationItem] <Object[]>] [[-BrandText] <string>] [[-BrandIcon] <string>]
  [[-BrandLogoPath] <string>] [[-BrandLogoCollapsedPath] <string>] [[-FaviconPath] <string>]
  [[-BrandUrl] <string>] [[-Description] <string>] [[-Author] <string>] [[-Footer] <string>]
- [[-ResourceMode] <string>] [[-ResourcePath] <string>] [-WhatIf] [-Confirm] [<CommonParameters>]
+ [[-ResourceMode] <string>] [[-ResourcePath] <string>] [-WhatIf] [-Confirm]
 ```
 
 ## DESCRIPTION
@@ -63,11 +63,12 @@ Creates an HTML report of the services & saves it to Services.html
 
 ```powershell
 $Cards = @(
-    @{ Title = 'Running'; Value = 120; Color = 'Success'; Icon = 'check-circle-fill' }
+```
+
+@{ Title = 'Running'; Value = 120; Color = 'Success'; Icon = 'check-circle-fill' }
     @{ Title = 'Stopped'; Value = 80; Color = 'Danger'; Icon = 'x-circle-fill' }
 )
 $Services | New-clNovaHtmlReport -Title 'Services' -SummaryCard $Cards -StatusMap @{ Status = @{ Running = 'Success'; Stopped = 'Danger' } } -Path .\Services.html
-```
 
 Creates a report with 2 summary cards & colors the Status column
 

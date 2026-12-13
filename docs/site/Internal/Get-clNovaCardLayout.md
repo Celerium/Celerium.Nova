@@ -22,7 +22,6 @@ Calculates how many summary cards are placed in each row
 
 ```
 Get-clNovaCardLayout [-Count] <int> [[-MaxPerRow] <int>] [[-MaxPerRowTablet] <int>]
- [<CommonParameters>]
 ```
 
 ## DESCRIPTION

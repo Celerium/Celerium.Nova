@@ -22,7 +22,7 @@ Creates the HTML of a group of summary cards that are laid out in evenly filled 
 
 ```
 New-clNovaHtmlSummaryCardSet [-Card] <Object[]> [[-MaxPerRow] <int>] [[-Id] <string>]
- [[-ResourcePath] <string>] [<CommonParameters>]
+ [[-ResourcePath] <string>]
 ```
 
 ## DESCRIPTION
@@ -48,8 +48,9 @@ parameters of New-clNovaHtmlSummaryCard (Title, Value, Note, Percent, Color, Ico
 
 ```powershell
 $Cards = 1..6 | ForEach-Object { @{ Title = "Card $_"; Value = $_ } }
-New-clNovaHtmlSummaryCardSet -Card $Cards
 ```
+
+New-clNovaHtmlSummaryCardSet -Card $Cards
 
 Returns the HTML of 6 cards placed on 2 rows with 3 cards on each row
 
@@ -57,11 +58,12 @@ Returns the HTML of 6 cards placed on 2 rows with 3 cards on each row
 
 ```powershell
 $Cards = @(
-    @{ Title = 'Supported'; Value = '14 | 61%'; Percent = 61; Color = 'Success'; Icon = 'check-circle-fill' }
+```
+
+@{ Title = 'Supported'; Value = '14 | 61%'; Percent = 61; Color = 'Success'; Icon = 'check-circle-fill' }
     [PSCustomObject]@{ Title = 'Total'; Value = 23; Icon = 'laptop' }
 )
 $Cards | New-clNovaHtmlSummaryCardSet -MaxPerRow 6
-```
 
 Returns the HTML of 2 cards, cards can be sent down the pipeline
 
