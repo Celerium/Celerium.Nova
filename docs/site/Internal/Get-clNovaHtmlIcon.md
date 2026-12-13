@@ -21,7 +21,7 @@ Gets an inline SVG icon for an HTML report
 ### __AllParameterSets
 
 ```
-Get-clNovaHtmlIcon [-Name] <string> [[-ResourcePath] <string>]
+Get-clNovaHtmlIcon [-Name] <string> [[-ResourcePath] <string>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION

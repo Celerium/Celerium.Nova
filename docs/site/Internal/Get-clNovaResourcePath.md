@@ -21,7 +21,7 @@ Finds a resource file (template, css, js, icon, or data file) of the module
 ### __AllParameterSets
 
 ```
-Get-clNovaResourcePath [-RelativePath] <string> [[-SearchPath] <string>]
+Get-clNovaResourcePath [-RelativePath] <string> [[-SearchPath] <string>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
