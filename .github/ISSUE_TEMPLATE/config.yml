@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Project Documentation
+  - name: 📖 Project documentation
     url: https://celerium.github.io/Celerium.Nova/
-    about: Read through the generated documentation
+    about: Guides & the help for every command of Celerium.Nova
+  - name: 🌐 Celerium website
+    url: https://celerium.org
+    about: More PowerShell modules & projects by Celerium

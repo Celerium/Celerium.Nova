@@ -1,32 +1,35 @@
-# Responsible Security Disclosure README standard
+# Security Policy
 
-## Our security policy and Your responsibility
+The Celerium.Nova maintainers take security seriously. Thank you for helping keep Celerium.Nova & its users safe.
 
-- **POLICY**:
+## Supported versions
 
-*Our security policy is to avoid leaving the ecosystem worse than we found it. Meaning we are not planning to introduce vulnerabilities into the ecosystem.*
+Security fixes are released for the latest version of Celerium.Nova that is published to the [PowerShell Gallery](https://www.powershellgallery.com/packages/Celerium.Nova). Update to the latest version before you report a problem.
 
-The "Celerium.Nova" team and community take all security bugs in "Celerium.Nova" seriously. Thank you for improving the security of "Celerium.Nova". We appreciate your efforts and responsible disclosure and will make every effort to acknowledge your contributions.
+## Report a vulnerability
 
-Report security bugs by emailing the lead maintainer at [celerium@celerium.org] and include the word "SECURITY" in the subject line..
+**Do not report security vulnerabilities in a public issue, discussion, or pull request.**
 
-The lead maintainer will acknowledge your email within a week, and will send a more detailed response 48 hours after that indicating the next steps in handling your report. After the initial reply to your report, the security team will endeavor to keep you informed of the progress towards a fix and full announcement, and may ask for additional information or guidance.
+Report them privately with either option:
 
-- "Celerium.Nova" will confirm the problem and determine the affected versions.
-- "Celerium.Nova" will audit code to find any potential similar problems.
-- "Celerium.Nova" will prepare fixes for all releases still under maintenance. These fixes will be released as fast as possible.
+- [Report a vulnerability](https://github.com/Celerium/Celerium.Nova/security/advisories/new) on GitHub (when private vulnerability reporting is enabled for the repository)
+- Email [issues@celerium.org](mailto:issues@celerium.org) with **SECURITY** & the module name in the subject
 
-Report security bugs in third-party modules to the person or team maintaining the module.
+Include as much of the following as you can:
 
-- **SECURITY DISCLOSURE**:
+- The affected version of Celerium.Nova, the PowerShell version, & the operating system
+- A description of the vulnerability & its impact, such as who could use it & what they could do
+- The steps or a minimal script to reproduce it
+- Any suggested fix or mitigation
 
-*Your responsibility is to report vulnerabilities to us using the guidelines outlined below.*
+Never include real API keys, tokens, passwords, or customer data. Use made-up values in examples.
 
-Please report vulnerabilities privately instead of opening a public issue. Email the lead maintainer, include the word "SECURITY" in the subject line, and give us enough information to reproduce the problem. Never include real credentials, usernames, or customer data in a report. Rotate any credential that may have been exposed. Keep these OWASP guidelines in mind ( <https://www.owasp.org/index.php/Vulnerability_Disclosure_Cheat_Sheet> ) when disclosing. Below are some recommendations for security disclosures:
+## What happens next
 
-- "Celerium.Nova" security contact { contact: mailto:[celerium@celerium.org] }
-- Disclosure format: When disclosing vulnerabilities please
-  1. Your name and affiliation (if any).
-  2. include scope of vulnerability. Let us know who could use this exploit.
-  3. document steps to identify the vulnerability. It is important that we can reproduce your findings.
-  4. how to exploit vulnerability, give us an attack scenario.
+1. You receive an acknowledgement as soon as possible.
+2. The maintainers confirm the problem, determine the affected versions, & check the code for similar problems.
+3. A fix is released & the vulnerability is disclosed once users can update. You are credited unless you prefer to stay anonymous.
+
+## Out of scope
+
+Vulnerabilities in a third-party service, API, or module that Celerium.Nova uses should be reported to that vendor or maintainer.

@@ -1,35 +1,26 @@
-# Pull Request
+## Summary
 
-## Description
+<!-- What does this pull request change, & why? -->
 
-Please include a summary of any changes. Please also include relevant motivation and context.
+## Related issues
 
-Fixes: #12345
-
-Fixes: <https://github.com/Celerium/Celerium.Nova/issues/12345>
+<!-- Link the issues this pull request resolves, for example: Fixes #123. Delete this section if there are none. -->
 
 ## Type of change
 
-Please delete options that are not relevant.
+- [ ] Bug fix
+- [ ] New feature
+- [ ] Breaking change
+- [ ] Documentation
+- [ ] Build, CI, or maintenance
 
-- [ ] Bug fix (non-breaking change which fixes an issue)
-- [ ] New feature (non-breaking change which adds functionality)
-- [ ] Breaking change (fix or feature that would cause existing functionality to not work as expected)
-- [ ] General code cleanup (non-breaking change which improves readability)
+## Testing
+
+<!-- How did you test the change? Include the PowerShell versions & operating systems you used. -->
 
 ## Checklist
 
-- [ ] I have reviewed the [Contributing](https://github.com/Celerium/Celerium.Nova/blob/main/.github/CONTRIBUTING.md) guide
-- [ ] I am pulling to the **main** branch
-- [ ] I have performed a self-review of my own code
-- [ ] I have commented my code, particularly in hard-to-understand areas
-- [ ] I have made corresponding changes to the documentation
-- [ ] I have added tests that prove my fix is effective or that my feature works
-- [ ] New and existing unit tests pass locally with my changes
-
-## How Has This Been Tested?
-
-Please describe the tests that you ran to verify your changes. Provide instructions so we can reproduce. Please also list any relevant details for your test configuration
-
-- [ ] Test A
-- [x] Test B
+- [ ] The Pester tests pass on Windows PowerShell 5.1 & PowerShell 7+ (`./build/Invoke-PesterTests.ps1`)
+- [ ] I added or updated tests for the change
+- [ ] I updated the comment-based help & documentation where needed
+- [ ] The change contains no API keys, tokens, passwords, or customer data

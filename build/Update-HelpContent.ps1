@@ -333,6 +333,28 @@ nav_order: 1
 
     }
 
+    #Sync the GitHub pages contributing page with the contributing guide
+    $ContributingPath = Join-Path -Path (Join-Path -Path $RootPath -ChildPath '.github') -ChildPath 'CONTRIBUTING.md'
+    if (Test-Path -Path $ContributingPath -PathType Leaf) {
+
+        $ContributingFrontMatter = @"
+---
+title: Contributing
+parent: Home
+nav_order: 3
+---
+
+[Source Contributing Guide](https://github.com/Celerium/$ModuleName/blob/main/.github/CONTRIBUTING.md)
+
+---
+
+
+"@
+        # Written without a BOM so that Jekyll can read the front matter
+        [System.IO.File]::WriteAllText( (Join-Path -Path $HelpDocsPath -ChildPath 'Contributing.md'), ($ContributingFrontMatter + [System.IO.File]::ReadAllText($ContributingPath)), [System.Text.UTF8Encoding]::new($false) )
+
+    }
+
 #EndRegion  [ Base module help ]
 
 #Region     [ Organize Markdown ]
