@@ -1,40 +1,27 @@
-name: 👋 Help Request
-description: What can the community help with
-title: "[Help Request]: "
+name: 👋 Help request
+description: Ask a question or get help using Celerium.Nova
+title: "[Help]: "
 labels: ["help wanted"]
 assignees:
   - Celerium
 body:
-  - type: checkboxes
-    id: ReadME
+  - type: markdown
     attributes:
-      label: Project README
-      description: "[Project README](https://github.com/Celerium/Celerium.Nova/blob/main/README.md)"
-      options:
-        - label: "Have you read the projects README?"
-  - type: checkboxes
-    id: WebDocumentation
-    attributes:
-      label: Online Documentation
-      description: "[Online Documentation](https://Celerium.github.io/Celerium.Nova/)"
-      options:
-        - label: "Have you read the online documentation"
-  - type: checkboxes
-    id: PowerShellHelp
-    attributes:
-      label: PowerShell Help
-      description: "Get-Help New-clNovaHtmlReport -Full"
-      options:
-        - label: "Have you read the help output?"
+      value: |
+        The [online documentation](https://celerium.github.io/Celerium.Nova/) & `Get-Help <CommandName> -Full` answer many questions. Please **redact API keys, tokens, passwords, & customer data** from everything you paste.
   - type: textarea
-    id: HelpRequest
+    id: question
     attributes:
-      label: Help Request
-      description: What would you like help with?
-      render: Text
+      label: What do you need help with?
+      description: What are you trying to do, what did you try, & where are you stuck?
+      placeholder: "I am trying to ... I tried ... but ..."
+    validations:
+      required: true
   - type: textarea
-    id: ExistingIssue
+    id: code
     attributes:
-      label: Existing Issue?
-      description: Is this related to an existing issue? If so please describe or link.
-      value: "Issue: #12345"
+      label: Code or output
+      description: Optional. The commands you ran & the output or error you got.
+      render: powershell
+    validations:
+      required: false
