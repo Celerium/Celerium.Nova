@@ -32,7 +32,7 @@ If the feature is accepted and I have time to test, the pull request will be app
 
 The module manifest is kept in sync with the module files by a script. The CI workflow runs it & fails when the committed manifest is different.
 
-* Run `build/Update-ModuleExports.ps1` after a function is added, renamed, or removed. It updates the export lists of `Celerium.Nova.psd1`:
+* Run `build/Update-ModuleExports.ps1` after a function is added, renamed, or removed. `build/New-Command.ps1 -Name <Verb-Noun> -Category <Category>` scaffolds a new function (with its help & a Pester test file) & runs the script for you. It updates the export lists of `Celerium.Nova.psd1`:
 
   ```powershell
   ./build/Update-ModuleExports.ps1

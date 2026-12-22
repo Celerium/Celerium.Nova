@@ -65,7 +65,7 @@
     param(
         [Parameter(Mandatory=$false, ParameterSetName = 'Install', ValueFromPipeline = $true)]
         [ValidateNotNullOrEmpty()]
-        [string[]]$Modules = @('ModuleBuilder', 'Pester', 'PSScriptAnalyzer', 'Microsoft.PowerShell.PlatyPS'),
+        [string[]]$Modules = @('ModuleBuilder', 'Pester', 'PSScriptAnalyzer', 'Microsoft.PowerShell.PlatyPS', 'Microsoft.PowerShell.PSResourceGet'),
 
         [Parameter(Mandatory=$false, ParameterSetName = 'Update')]
         [switch]$ForceUpdate

@@ -4,15 +4,9 @@ name: Documentation
 # MakeCab.exe is only available on Windows, so the external help cab files are built on a Windows runner
 
 on:
-  workflow_dispatch:
   push:
     branches: [ "main" ]
-    paths:
-      - 'Celerium.Nova/**'
-      - 'build/HtmlReport/**'
-      - 'README.md'
-      - 'build/Update-HelpContent.ps1'
-      - 'build/Invoke-HelpContent.ps1'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -42,6 +36,7 @@ jobs:
         run: ./build/Invoke-HelpContent.ps1 -Verbose
 
       - name: Commit the documentation changes
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

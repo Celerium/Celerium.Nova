@@ -1,17 +1,27 @@
 name: Release
 
-# Builds & tests on a version tag or workflow dispatch; publishes on tags or when requested
+# Builds, tests, & publishes the module
+#   - A push to main builds, tests, & does a dry run of the publishing
+#   - A version tag (v*) publishes, the tag must match the ModuleVersion of the manifest
+#   - A manual run publishes unless dry_run is set
+# The ChangeLog workflow runs after this workflow completes successfully
 # Add the PowerShell Gallery API key as the PSGALLERY_API_KEY repository secret to publish
 
 on:
   push:
-    tags: [ "v[0-9]+.[0-9]+.[0-9]+" ]
+    branches: [ "main" ]
+    tags: [ 'v*' ]
   workflow_dispatch:
     inputs:
-      publish:
-        description: 'Publish the module to the PowerShell Gallery'
+      dry_run:
+        description: 'Dry run (build and validate, but do not publish or create a release)'
         type: boolean
-        default: false
+        default: true
+
+env:
+  # A push to main is a dry run (build, test, & validate the package), a version tag or a manual run publishes
+  # unless the dry_run input is set (inputs.dry_run is empty for push events)
+  DRY_RUN: ${{ (github.event_name == 'push' && github.ref_type == 'branch') || (github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
 
 permissions:
   contents: write
@@ -54,8 +64,23 @@ jobs:
       - name: Create the release archive
         run: Compress-Archive -Path "./build/Celerium.Nova/$env:MODULE_VERSION/*" -DestinationPath "./Celerium.Nova-$env:MODULE_VERSION.zip"
 
+      - name: Validate PowerShell Gallery publishing (dry run)
+        if: env.DRY_RUN == 'true'
+        run: |
+          # Publish-Module -WhatIf fails for a version that is already on the Gallery, which is normal between releases
+          $Published = $false
+          try {
+            $null = Find-Module -Name Celerium.Nova -RequiredVersion $env:MODULE_VERSION -Repository PSGallery -ErrorAction Stop
+            $Published = $true
+          }
+          catch {
+            if ($_.FullyQualifiedErrorId -notlike 'NoMatchFound*' -and $_.Exception.Message -notmatch 'No match was found') { throw }
+          }
+          if ($Published) { Write-Output "Celerium.Nova [ $env:MODULE_VERSION ] is already published, the publishing validation is skipped" }
+          else { ./build/Publish-CeleriumModule.ps1 -Version $env:MODULE_VERSION -NuGetApiKey 'DRY_RUN_ONLY' -WhatIf -Verbose }
+
       - name: Create the GitHub release
-        if: github.ref_type == 'tag' || (github.event_name == 'workflow_dispatch' && inputs.publish)
+        if: env.DRY_RUN != 'true'
         uses: softprops/action-gh-release@v3
         with:
           tag_name: v${{ env.MODULE_VERSION }}
@@ -64,19 +89,9 @@ jobs:
           generate_release_notes: true
 
       - name: Publish to the PowerShell Gallery
-        if: github.ref_type == 'tag' || inputs.publish
+        if: env.DRY_RUN != 'true'
         env:
           PSGALLERY_API_KEY: ${{ secrets.PSGALLERY_API_KEY }}
         run: |
           if (-not $env:PSGALLERY_API_KEY) { throw 'The PSGALLERY_API_KEY secret is not set' }
           ./build/Publish-CeleriumModule.ps1 -Version $env:MODULE_VERSION -NuGetApiKey $env:PSGALLERY_API_KEY
-
-  changelog:
-    name: Update the changelog
-    needs: release
-    if: github.ref_type == 'tag' || (github.event_name == 'workflow_dispatch' && inputs.publish)
-    uses: ./.github/workflows/changelog.yml
-    with:
-      tag: ${{ needs.release.outputs.tag }}
-    permissions:
-      contents: write
