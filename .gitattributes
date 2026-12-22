@@ -4,3 +4,7 @@
 *.ico   binary
 *.pdn   binary
 *.cab   binary
+
+# Archive files
+*.zip   binary
+*.7z    binary
