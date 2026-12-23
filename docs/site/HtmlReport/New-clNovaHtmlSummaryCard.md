@@ -23,7 +23,7 @@ Creates the HTML of one summary card
 ```
 New-clNovaHtmlSummaryCard [-Title] <string> [-Value] <Object> [[-Note] <string>]
  [[-Percent] <double>] [[-Color] <string>] [[-Icon] <string>] [[-Tooltip] <string>]
- [[-Url] <string>] [[-ResourcePath] <string>]
+ [[-Url] <string>] [[-ResourcePath] <string>] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
